@@ -1,11 +1,12 @@
 Package: ohwhaley
-Title: What the Package Does (One Line, Title Case)
+Title: ohwhaley package
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    person("Anthony", "Katsaros", , "anthony.katsaros@students.mq.edu.au", role = c("aut", "cre"))
+Description: ohwhaley contains one function only. say() will echo a randomly chosen whale-themed phrase for your enjoyment.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Imports: 
+    magrittr
